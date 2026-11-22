@@ -275,6 +275,29 @@ header{animation:hdrIn .9s var(--ease) .9s backwards}
 }
 
 </style>
+<style>
+.industry-card{cursor:pointer;min-height:0;transition:transform .55s var(--ease),border-color .45s ease,box-shadow .45s ease}
+.industry-card:hover,.industry-card:focus-visible{transform:translateY(-8px);border-color:#e9c779aa;box-shadow:0 18px 48px #0008,0 0 25px #e9c77915;outline:none}
+.industry-thumb{height:165px;margin:-30px -30px 24px;position:relative;overflow:hidden;background-size:cover;background-position:center}
+.industry-thumb:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#08090dba,transparent 75%)}
+.industry-thumb span{position:absolute;bottom:13px;left:18px;font-size:34px;filter:drop-shadow(0 3px 12px #000)}
+.thumb-site-fastfood{background-image:url('https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=900&q=85')}
+.thumb-site-salon{background-image:url('https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=900&q=85')}
+.thumb-site-gym{background-image:url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=900&q=85')}
+.thumb-site-clinic{background-image:url('https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=900&q=85')}
+.thumb-site-watch{background-image:url('https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=85')}
+.thumb-site-school{background-image:url('https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=85')}
+.industry-card h3{font-size:21px;margin-bottom:9px}.industry-card p{min-height:70px}.industry-card .price{font-size:clamp(23px,2.8vw,31px);margin-top:8px}.industry-card .text-link{margin-top:10px}
+.detail-hero{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center;padding:24px 0 58px}
+.detail-copy h2{font-size:clamp(38px,5.5vw,62px);line-height:1.08;margin:10px 0 18px}.detail-copy p{color:var(--muted);font-size:15px;line-height:1.9}
+.detail-price{font-size:clamp(30px,4vw,43px);font-weight:800;color:var(--gold);margin-top:24px}.detail-copy>small{display:block;color:#888894;font-size:11px;margin-top:3px}
+.detail-actions{margin-top:25px}.detail-image{min-height:360px;border-radius:18px;background-size:cover;background-position:center;position:relative;overflow:hidden;border:1px solid #e9c77955;box-shadow:0 20px 60px #0008}
+.detail-image:after{content:"";position:absolute;inset:0;border:1px solid #ffffff20;border-radius:18px;box-shadow:inset 0 0 70px #08090d66}
+.detail-image span{position:absolute;right:22px;bottom:15px;font-size:55px;filter:drop-shadow(0 5px 15px #000)}
+.detail-section-title{margin-top:15px}.detail-features{grid-template-columns:repeat(2,minmax(0,1fr))}.detail-features .feat{margin:8px 0 0}
+.category-detail .notice{margin-bottom:25px}
+@media(max-width:700px){.industry-thumb{margin:-26px -26px 20px}.detail-hero{grid-template-columns:1fr;gap:25px;padding-top:10px}.detail-image{min-height:245px;order:-1}.detail-features{grid-template-columns:1fr}.detail-copy h2{font-size:42px}.detail-actions .btn{flex:1}}
+</style>
 </head>
 <body>
 
@@ -481,54 +504,124 @@ header{animation:hdrIn .9s var(--ease) .9s backwards}
   </div>
 </section>
 
-<section class="page-view" id="view-website-pricing" hidden>
-  <div class="container">
-    <a class="back" href="#home" data-go="">← Back to Home</a>
-    <div class="section-title">
-      <small>WEBSITE MAKING</small>
-      <h2>Website <span class="gold">Prices.</span></h2>
-      <p>Pick the website that fits your work. Message us on WhatsApp: <a class="gold" href="https://wa.me/923097570473" target="_blank" rel="noopener">+92 309 7570473</a></p>
-    </div>
-    <div class="grid three">
-      <article class="card price-card">
-        <span class="tier">BASIC</span>
-        <div class="price">Rs 3,000 – 5,000</div>
-        <div class="price-note">Basic website</div>
-        <ul class="feat"><li>Based on 5 to 8 pages</li></ul>
-        <a href="https://wa.me/923097570473?text=Hi%2C%20I%20want%20the%20Basic%20website%20%28Rs%203%2C000%20-%205%2C000%29." class="btn" target="_blank" rel="noopener">Choose Basic ↗</a>
-      </article>
-      <article class="card price-card">
-        <span class="tier">INTERMEDIATE</span>
-        <div class="price">Rs 5,000 – 8,000</div>
-        <div class="price-note">Intermediate website</div>
-        <ul class="feat"><li>Up to 15 pages</li><li>Animations and more</li></ul>
-        <a href="https://wa.me/923097570473?text=Hi%2C%20I%20want%20the%20Intermediate%20website%20%28Rs%205%2C000%20-%208%2C000%29." class="btn" target="_blank" rel="noopener">Choose Intermediate ↗</a>
-      </article>
-      <article class="card price-card">
-        <span class="tier">ADVANCED</span>
-        <div class="price">Rs 8,000 – 15,000</div>
-        <div class="price-note">Advanced website</div>
-        <ul class="feat"><li>Up to 30 pages</li><li>Advanced technology</li></ul>
-        <a href="https://wa.me/923097570473?text=Hi%2C%20I%20want%20the%20Advanced%20website%20%28Rs%208%2C000%20-%2015%2C000%29." class="btn" target="_blank" rel="noopener">Choose Advanced ↗</a>
-      </article>
-    </div>
-    <article class="card price-card custom-card">
-      <div class="custom-info">
-        <span class="tier">CUSTOMIZE</span>
-        <div class="price">Custom Price</div>
-        <div class="price-note">Your own website, your own plan</div>
-        <ul class="feat"><li>Choose your own number of pages</li><li>Add the design, animations and features you want</li><li>Share your idea and budget and we will quote the price</li></ul>
-      </div>
-      <a href="https://wa.me/923097570473?text=Hi%2C%20I%20want%20a%20customized%20website.%20I%20will%20share%20my%20requirements." class="btn" target="_blank" rel="noopener">Customize Your Website ↗</a>
-    </article>
-    <div class="notice">
-      <span class="pill">DEMO WEBSITE</span>
-      <p>Demo website for checking. Open it to see how our work looks before you order.</p>
-      <a href="https://tayyab-ajar-official.github.io/the-premium-crust-pizza-rawali/" class="btn" target="_blank" rel="noopener">View Demo Website ↗</a>
-    </div>
-  </div>
-</section>
-
+<section class="page-view" id="view-website-pricing" hidden><div class="container">
+<a class="back" href="#home" data-go="">← Back to Home</a>
+<div class="section-title"><small>WEBSITE MAKING</small><h2>Choose Your <span class="gold">Website.</span></h2>
+<p>Select a business category to see its features, estimated price range and live demo.</p></div>
+<div class="grid three industry-grid"><article class="card price-card industry-card" data-go="site-fastfood" role="link" tabindex="0" aria-label="View Fast Food & Restaurant website details">
+      <div class="industry-thumb thumb-site-fastfood"><span>🍔</span></div>
+      <span class="tier">WEBSITE CATEGORY</span><h3>Fast Food & Restaurant</h3><p>Restaurant menus, food galleries, offers and customer enquiries.</p>
+      <div class="price">Rs 3,000 – 15,000</div><div class="price-note">Estimated project price</div>
+      <span class="text-link">VIEW DETAILS &amp; DEMO ↗</span></article><article class="card price-card industry-card" data-go="site-salon" role="link" tabindex="0" aria-label="View Beauty Salon website details">
+      <div class="industry-thumb thumb-site-salon"><span>💇</span></div>
+      <span class="tier">WEBSITE CATEGORY</span><h3>Beauty Salon</h3><p>A stylish website for salon services, packages, galleries and appointment enquiries.</p>
+      <div class="price">Rs 2,000 – 8,000</div><div class="price-note">Estimated project price</div>
+      <span class="text-link">VIEW DETAILS &amp; DEMO ↗</span></article><article class="card price-card industry-card" data-go="site-gym" role="link" tabindex="0" aria-label="View Gym & Fitness website details">
+      <div class="industry-thumb thumb-site-gym"><span>🏋️</span></div>
+      <span class="tier">WEBSITE CATEGORY</span><h3>Gym & Fitness</h3><p>Promote memberships, training programs, facilities and your fitness brand.</p>
+      <div class="price">Rs 1,000 – 4,000</div><div class="price-note">Estimated project price</div>
+      <span class="text-link">VIEW DETAILS &amp; DEMO ↗</span></article><article class="card price-card industry-card" data-go="site-clinic" role="link" tabindex="0" aria-label="View Medical / Dental Clinic website details">
+      <div class="industry-thumb thumb-site-clinic"><span>🦷</span></div>
+      <span class="tier">WEBSITE CATEGORY</span><h3>Medical / Dental Clinic</h3><p>A professional clinic website for treatments, doctor details and appointment enquiries.</p>
+      <div class="price">Rs 4,000 – 15,000</div><div class="price-note">Estimated project price</div>
+      <span class="text-link">VIEW DETAILS &amp; DEMO ↗</span></article><article class="card price-card industry-card" data-go="site-watch" role="link" tabindex="0" aria-label="View Watch Shop website details">
+      <div class="industry-thumb thumb-site-watch"><span>⌚</span></div>
+      <span class="tier">WEBSITE CATEGORY</span><h3>Watch Shop</h3><p>A premium product showcase for watch collections, featured products and shop enquiries.</p>
+      <div class="price">Rs 3,000 – 9,000</div><div class="price-note">Estimated project price</div>
+      <span class="text-link">VIEW DETAILS &amp; DEMO ↗</span></article><article class="card price-card industry-card" data-go="site-school" role="link" tabindex="0" aria-label="View School & Education website details">
+      <div class="industry-thumb thumb-site-school"><span>🎓</span></div>
+      <span class="tier">WEBSITE CATEGORY</span><h3>School & Education</h3><p>An education website for classes, admissions, fees, facilities and school information.</p>
+      <div class="price">Custom Quote</div><div class="price-note">Estimated project price</div>
+      <span class="text-link">VIEW DETAILS &amp; DEMO ↗</span></article></div>
+<article class="card price-card custom-card"><div class="custom-info"><span class="tier">FULLY CUSTOMIZABLE</span>
+<div class="price">Your Idea. Your Website.</div><div class="price-note">We can tailor the website to your business and budget.</div>
+<ul class="feat"><li>Custom pages, sections and content</li><li>Colors, fonts, images and animations</li><li>Menus, products, forms, galleries and more</li><li>Mobile-friendly design and demo preview</li></ul></div>
+<a href="https://wa.me/923097570473?text=Hi%2C%20I%20want%20a%20custom%20website.%20Please%20discuss%20my%20requirements." class="btn" target="_blank" rel="noopener">Discuss Custom Website ↗</a></article>
+<div class="notice"><span class="pill">HOW PRICING WORKS</span><p>Prices are estimated ranges. Final quotes depend on pages, features, content and custom requirements. School website pricing is available on request.</p>
+<a href="https://wa.me/923097570473" class="btn" target="_blank" rel="noopener">Get a Quote ↗</a></div></div></section><section class="page-view category-detail" id="view-site-fastfood" hidden><div class="container">
+      <a class="back" href="#website-pricing" data-go="website-pricing">← Back to Website Categories</a>
+      <div class="detail-hero"><div class="detail-copy"><span class="tier">BUSINESS WEBSITE</span>
+      <h2>Fast Food & Restaurant Website</h2><p>Restaurant menus, food galleries, offers and customer enquiries. We can tailor the layout, sections and content to your brand and requirements.</p>
+      <div class="detail-price">Rs 3,000 – 15,000</div><small>Estimated project price · Final quote depends on requirements</small>
+      <div class="actions detail-actions"><a class="btn" href="https://tayyab-ajar-official.github.io/the-premium-crust-pizza-rawali/" target="_blank" rel="noopener">Open Live Demo ↗</a>
+      <a class="btn btn-outline" href="https://wa.me/923097570473?text=Hi%2C%20I%20am%20interested%20in%20a%20Fast%20Food%20%26%20Restaurant%20website.%20Please%20share%20details%20and%20a%20quote." target="_blank" rel="noopener">Get This Website ↗</a></div></div>
+      <div class="detail-image" style="background-image:linear-gradient(0deg,#08090d88,#08090d05),url('https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1200&q=85')"><span>🍔</span></div></div>
+      <div class="section-title detail-section-title"><small>WHAT CAN BE INCLUDED</small><h2>Made for <span class="gold">your business.</span></h2>
+      <p>Every design can be adjusted to match your brand, services and audience.</p></div>
+      <div class="grid detail-features"><article class="card"><div class="card-icon">✦</div><h3>Website Features</h3><ul class="feat"><li>Menu and food categories</li><li>HD food gallery</li><li>Special deals and offers</li><li>Location and contact</li></ul></article>
+      <article class="card"><div class="card-icon">⚙️</div><h3>Fully Customizable</h3><ul class="feat"><li>Your preferred colors, fonts and logo</li><li>Custom pages, sections, images and text</li><li>Animations, effects and interactive elements</li><li>Extra features based on your needs</li></ul></article></div>
+      <div class="notice"><span class="pill">SEE IT IN ACTION</span><p>Open the live demo to explore an example of this website category. Your final website can be customized for your own business.</p>
+      <a href="https://tayyab-ajar-official.github.io/the-premium-crust-pizza-rawali/" class="btn" target="_blank" rel="noopener">View Live Demo ↗</a></div></div></section>
+<section class="page-view category-detail" id="view-site-salon" hidden><div class="container">
+      <a class="back" href="#website-pricing" data-go="website-pricing">← Back to Website Categories</a>
+      <div class="detail-hero"><div class="detail-copy"><span class="tier">BUSINESS WEBSITE</span>
+      <h2>Beauty Salon Website</h2><p>A stylish website for salon services, packages, galleries and appointment enquiries. We can tailor the layout, sections and content to your brand and requirements.</p>
+      <div class="detail-price">Rs 2,000 – 8,000</div><small>Estimated project price · Final quote depends on requirements</small>
+      <div class="actions detail-actions"><a class="btn" href="https://tayyab-ajar-official.github.io/abbs-aman-beauty-salon-kamoke/" target="_blank" rel="noopener">Open Live Demo ↗</a>
+      <a class="btn btn-outline" href="https://wa.me/923097570473?text=Hi%2C%20I%20am%20interested%20in%20a%20Beauty%20Salon%20website.%20Please%20share%20details%20and%20a%20quote." target="_blank" rel="noopener">Get This Website ↗</a></div></div>
+      <div class="detail-image" style="background-image:linear-gradient(0deg,#08090d88,#08090d05),url('https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1200&q=85')"><span>💇</span></div></div>
+      <div class="section-title detail-section-title"><small>WHAT CAN BE INCLUDED</small><h2>Made for <span class="gold">your business.</span></h2>
+      <p>Every design can be adjusted to match your brand, services and audience.</p></div>
+      <div class="grid detail-features"><article class="card"><div class="card-icon">✦</div><h3>Website Features</h3><ul class="feat"><li>Beauty services and packages</li><li>Service prices and offers</li><li>Salon gallery</li><li>Appointment enquiry</li></ul></article>
+      <article class="card"><div class="card-icon">⚙️</div><h3>Fully Customizable</h3><ul class="feat"><li>Your preferred colors, fonts and logo</li><li>Custom pages, sections, images and text</li><li>Animations, effects and interactive elements</li><li>Extra features based on your needs</li></ul></article></div>
+      <div class="notice"><span class="pill">SEE IT IN ACTION</span><p>Open the live demo to explore an example of this website category. Your final website can be customized for your own business.</p>
+      <a href="https://tayyab-ajar-official.github.io/abbs-aman-beauty-salon-kamoke/" class="btn" target="_blank" rel="noopener">View Live Demo ↗</a></div></div></section>
+<section class="page-view category-detail" id="view-site-gym" hidden><div class="container">
+      <a class="back" href="#website-pricing" data-go="website-pricing">← Back to Website Categories</a>
+      <div class="detail-hero"><div class="detail-copy"><span class="tier">BUSINESS WEBSITE</span>
+      <h2>Gym & Fitness Website</h2><p>Promote memberships, training programs, facilities and your fitness brand. We can tailor the layout, sections and content to your brand and requirements.</p>
+      <div class="detail-price">Rs 1,000 – 4,000</div><small>Estimated project price · Final quote depends on requirements</small>
+      <div class="actions detail-actions"><a class="btn" href="https://tayyab-ajar-official.github.io/gym-demo/" target="_blank" rel="noopener">Open Live Demo ↗</a>
+      <a class="btn btn-outline" href="https://wa.me/923097570473?text=Hi%2C%20I%20am%20interested%20in%20a%20Gym%20%26%20Fitness%20website.%20Please%20share%20details%20and%20a%20quote." target="_blank" rel="noopener">Get This Website ↗</a></div></div>
+      <div class="detail-image" style="background-image:linear-gradient(0deg,#08090d88,#08090d05),url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1200&q=85')"><span>🏋️</span></div></div>
+      <div class="section-title detail-section-title"><small>WHAT CAN BE INCLUDED</small><h2>Made for <span class="gold">your business.</span></h2>
+      <p>Every design can be adjusted to match your brand, services and audience.</p></div>
+      <div class="grid detail-features"><article class="card"><div class="card-icon">✦</div><h3>Website Features</h3><ul class="feat"><li>Membership and fee plans</li><li>Training programs</li><li>Trainer and gym information</li><li>Enquiry and contact</li></ul></article>
+      <article class="card"><div class="card-icon">⚙️</div><h3>Fully Customizable</h3><ul class="feat"><li>Your preferred colors, fonts and logo</li><li>Custom pages, sections, images and text</li><li>Animations, effects and interactive elements</li><li>Extra features based on your needs</li></ul></article></div>
+      <div class="notice"><span class="pill">SEE IT IN ACTION</span><p>Open the live demo to explore an example of this website category. Your final website can be customized for your own business.</p>
+      <a href="https://tayyab-ajar-official.github.io/gym-demo/" class="btn" target="_blank" rel="noopener">View Live Demo ↗</a></div></div></section>
+<section class="page-view category-detail" id="view-site-clinic" hidden><div class="container">
+      <a class="back" href="#website-pricing" data-go="website-pricing">← Back to Website Categories</a>
+      <div class="detail-hero"><div class="detail-copy"><span class="tier">BUSINESS WEBSITE</span>
+      <h2>Medical / Dental Clinic Website</h2><p>A professional clinic website for treatments, doctor details and appointment enquiries. We can tailor the layout, sections and content to your brand and requirements.</p>
+      <div class="detail-price">Rs 4,000 – 15,000</div><small>Estimated project price · Final quote depends on requirements</small>
+      <div class="actions detail-actions"><a class="btn" href="https://tayyab-ajar-official.github.io/a-dentist-demo/" target="_blank" rel="noopener">Open Live Demo ↗</a>
+      <a class="btn btn-outline" href="https://wa.me/923097570473?text=Hi%2C%20I%20am%20interested%20in%20a%20Medical%20/%20Dental%20Clinic%20website.%20Please%20share%20details%20and%20a%20quote." target="_blank" rel="noopener">Get This Website ↗</a></div></div>
+      <div class="detail-image" style="background-image:linear-gradient(0deg,#08090d88,#08090d05),url('https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&q=85')"><span>🦷</span></div></div>
+      <div class="section-title detail-section-title"><small>WHAT CAN BE INCLUDED</small><h2>Made for <span class="gold">your business.</span></h2>
+      <p>Every design can be adjusted to match your brand, services and audience.</p></div>
+      <div class="grid detail-features"><article class="card"><div class="card-icon">✦</div><h3>Website Features</h3><ul class="feat"><li>Treatments and services</li><li>Doctor / dentist profile</li><li>Clinic timings and location</li><li>Appointment enquiry</li></ul></article>
+      <article class="card"><div class="card-icon">⚙️</div><h3>Fully Customizable</h3><ul class="feat"><li>Your preferred colors, fonts and logo</li><li>Custom pages, sections, images and text</li><li>Animations, effects and interactive elements</li><li>Extra features based on your needs</li></ul></article></div>
+      <div class="notice"><span class="pill">SEE IT IN ACTION</span><p>Open the live demo to explore an example of this website category. Your final website can be customized for your own business.</p>
+      <a href="https://tayyab-ajar-official.github.io/a-dentist-demo/" class="btn" target="_blank" rel="noopener">View Live Demo ↗</a></div></div></section>
+<section class="page-view category-detail" id="view-site-watch" hidden><div class="container">
+      <a class="back" href="#website-pricing" data-go="website-pricing">← Back to Website Categories</a>
+      <div class="detail-hero"><div class="detail-copy"><span class="tier">BUSINESS WEBSITE</span>
+      <h2>Watch Shop Website</h2><p>A premium product showcase for watch collections, featured products and shop enquiries. We can tailor the layout, sections and content to your brand and requirements.</p>
+      <div class="detail-price">Rs 3,000 – 9,000</div><small>Estimated project price · Final quote depends on requirements</small>
+      <div class="actions detail-actions"><a class="btn" href="https://hussainshahbaz1242-lgtm.github.io/Watch-demo/" target="_blank" rel="noopener">Open Live Demo ↗</a>
+      <a class="btn btn-outline" href="https://wa.me/923097570473?text=Hi%2C%20I%20am%20interested%20in%20a%20Watch%20Shop%20website.%20Please%20share%20details%20and%20a%20quote." target="_blank" rel="noopener">Get This Website ↗</a></div></div>
+      <div class="detail-image" style="background-image:linear-gradient(0deg,#08090d88,#08090d05),url('https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1200&q=85')"><span>⌚</span></div></div>
+      <div class="section-title detail-section-title"><small>WHAT CAN BE INCLUDED</small><h2>Made for <span class="gold">your business.</span></h2>
+      <p>Every design can be adjusted to match your brand, services and audience.</p></div>
+      <div class="grid detail-features"><article class="card"><div class="card-icon">✦</div><h3>Website Features</h3><ul class="feat"><li>Watch collections and products</li><li>Product details</li><li>Offers and brand highlights</li><li>Shop information and contact</li></ul></article>
+      <article class="card"><div class="card-icon">⚙️</div><h3>Fully Customizable</h3><ul class="feat"><li>Your preferred colors, fonts and logo</li><li>Custom pages, sections, images and text</li><li>Animations, effects and interactive elements</li><li>Extra features based on your needs</li></ul></article></div>
+      <div class="notice"><span class="pill">SEE IT IN ACTION</span><p>Open the live demo to explore an example of this website category. Your final website can be customized for your own business.</p>
+      <a href="https://hussainshahbaz1242-lgtm.github.io/Watch-demo/" class="btn" target="_blank" rel="noopener">View Live Demo ↗</a></div></div></section>
+<section class="page-view category-detail" id="view-site-school" hidden><div class="container">
+      <a class="back" href="#website-pricing" data-go="website-pricing">← Back to Website Categories</a>
+      <div class="detail-hero"><div class="detail-copy"><span class="tier">BUSINESS WEBSITE</span>
+      <h2>School & Education Website</h2><p>An education website for classes, admissions, fees, facilities and school information. We can tailor the layout, sections and content to your brand and requirements.</p>
+      <div class="detail-price">Custom Quote</div><small>Estimated project price · Final quote depends on requirements</small>
+      <div class="actions detail-actions"><a class="btn" href="https://tayyab-ajar-official.github.io/school.-demo/" target="_blank" rel="noopener">Open Live Demo ↗</a>
+      <a class="btn btn-outline" href="https://wa.me/923097570473?text=Hi%2C%20I%20am%20interested%20in%20a%20School%20%26%20Education%20website.%20Please%20share%20details%20and%20a%20quote." target="_blank" rel="noopener">Get This Website ↗</a></div></div>
+      <div class="detail-image" style="background-image:linear-gradient(0deg,#08090d88,#08090d05),url('https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1200&q=85')"><span>🎓</span></div></div>
+      <div class="section-title detail-section-title"><small>WHAT CAN BE INCLUDED</small><h2>Made for <span class="gold">your business.</span></h2>
+      <p>Every design can be adjusted to match your brand, services and audience.</p></div>
+      <div class="grid detail-features"><article class="card"><div class="card-icon">✦</div><h3>Website Features</h3><ul class="feat"><li>Classes and academic programs</li><li>Admissions and enquiry form</li><li>Fee structure and facilities</li><li>Notices, gallery and contact</li></ul></article>
+      <article class="card"><div class="card-icon">⚙️</div><h3>Fully Customizable</h3><ul class="feat"><li>Your preferred colors, fonts and logo</li><li>Custom pages, sections, images and text</li><li>Animations, effects and interactive elements</li><li>Extra features based on your needs</li></ul></article></div>
+      <div class="notice"><span class="pill">SEE IT IN ACTION</span><p>Open the live demo to explore an example of this website category. Your final website can be customized for your own business.</p>
+      <a href="https://tayyab-ajar-official.github.io/school.-demo/" class="btn" target="_blank" rel="noopener">View Live Demo ↗</a></div></div></section>
 <section class="page-view" id="view-animation" hidden>
   <div class="container">
     <a class="back" href="#home" data-go="">← Back to Home</a>
@@ -945,5 +1038,29 @@ document.addEventListener("pointermove", e => {
 })();
 </script>
 
+<script>
+(function(){
+  function navigate(name){
+    // Use the same page-transition controller as the rest of the website.
+    const proxy=document.createElement("a");
+    proxy.href="#"+name;
+    proxy.setAttribute("data-go",name);
+    proxy.style.display="none";
+    document.body.appendChild(proxy);
+    proxy.click();
+    proxy.remove();
+  }
+  document.querySelectorAll(".industry-card[role=link]").forEach(card=>{
+    card.addEventListener("click",e=>{
+      if(e.target.closest("a,button"))return;
+      e.preventDefault();
+      navigate(card.getAttribute("data-go"));
+    });
+    card.addEventListener("keydown",e=>{
+      if(e.key==="Enter"||e.key===" "){e.preventDefault();navigate(card.getAttribute("data-go"));}
+    });
+  });
+})();
+</script>
 </body>
 </html>
