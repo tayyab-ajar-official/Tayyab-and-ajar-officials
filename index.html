@@ -287,6 +287,23 @@ header{animation:hdrIn .9s var(--ease) .9s backwards}
 .thumb-site-clinic{background-image:url('https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=900&q=85')}
 .thumb-site-watch{background-image:url('https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=85')}
 .thumb-site-school{background-image:url('https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=85')}
+.thumb-site-hospital{background-image:linear-gradient(135deg,#0d2a33,#0a1a24 55%,#14323a)}
+/* ===== games ===== */
+.game-card{display:block;color:inherit;text-decoration:none;cursor:pointer;max-width:520px;margin:0 auto;transition:transform .55s var(--ease),border-color .45s ease,box-shadow .45s ease}
+.game-card:hover,.game-card:focus-visible{transform:translateY(-8px);border-color:#e9c779aa;box-shadow:0 18px 48px #0008,0 0 25px #e9c77915;outline:none}
+.game-logo{position:relative;height:190px;margin:-30px -30px 24px;overflow:hidden;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#2a1608,#120b06 55%,#3a2208)}
+.game-logo img{border-radius:22px;position:relative;z-index:1;max-width:80%;max-height:82%;object-fit:contain;filter:drop-shadow(0 6px 18px #000a)}
+.game-logo .fallback{position:absolute;font-size:64px;filter:drop-shadow(0 4px 14px #000)}
+.game-logo:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#08090d99,transparent 70%)}
+.game-logo.big{height:auto;min-height:340px;margin:0;border-radius:18px;border:1px solid #e9c77955;box-shadow:0 20px 60px #0008}
+.game-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:8px 0 46px}
+.game-stat{border:1px solid #e9c77933;border-radius:14px;padding:16px 18px;background:#ffffff06}
+.game-stat small{display:block;color:#888894;font-size:10px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:6px}
+.game-stat b{font-size:17px;color:var(--gold)}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px}
+.chips span{border:1px solid #e9c77944;border-radius:999px;padding:7px 14px;font-size:13px}
+.game-dl{margin-top:25px}
+@media(max-width:760px){.game-logo.big{min-height:240px}}
 .industry-card h3{font-size:21px;margin-bottom:9px}.industry-card p{min-height:70px}.industry-card .price{font-size:clamp(23px,2.8vw,31px);margin-top:8px}.industry-card .text-link{margin-top:10px}
 .detail-hero{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center;padding:24px 0 58px}
 .detail-copy h2{font-size:clamp(38px,5.5vw,62px);line-height:1.08;margin:10px 0 18px}.detail-copy p{color:var(--muted);font-size:15px;line-height:1.9}
@@ -308,7 +325,7 @@ header{animation:hdrIn .9s var(--ease) .9s backwards}
     <nav>
       <a class="logo" href="#home">AJAR <span>&amp;</span> TAYYAB</a>
       <div class="nav-links">
-        <a href="#home">Home</a><a href="#highlights">Highlights</a><a href="#videos">Demo Ads</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a>
+        <a href="#home">Home</a><a href="#highlights">Highlights</a><a href="#videos">Demo Ads</a><a href="#games">Games</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a>
       </div>
       <a class="btn nav-contact" href="https://wa.me/923076231094" target="_blank" rel="noopener">Contact ↗</a>
     </nav>
@@ -377,6 +394,23 @@ header{animation:hdrIn .9s var(--ease) .9s backwards}
         <h3>Demo Ad 3</h3>
       </article>
     </div>
+  </div>
+</section>
+<div class="gold-line"></div>
+<section id="games">
+  <div class="container">
+    <div class="section-title reveal">
+      <small>OUR GAMES</small>
+      <h2>Play Our <span class="gold">Games.</span></h2>
+      <p>Games made by our studio. Tap a game to see its details and download it.</p>
+    </div>
+    <a class="card game-card reveal" href="#game-dbz" data-go="game-dbz" aria-label="View Warriors of the Dragon Ball game details">
+      <div class="game-logo"><span class="fallback">🐉</span><img src="game-logo.png" alt="Warriors of the Dragon Ball logo" onerror="this.style.display='none'"></div>
+      <span class="tier">ANDROID GAME</span>
+      <h3>Warriors of the Dragon Ball</h3>
+      <p>A Dragon Ball action fighting game with Story Mode, PvP, Team Death Match and LAN multiplayer. Version 1.344.</p>
+      <span class="text-link">VIEW DETAILS &amp; DOWNLOAD ↗</span>
+    </a>
   </div>
 </section>
 <div class="gold-line"></div>
@@ -531,13 +565,17 @@ header{animation:hdrIn .9s var(--ease) .9s backwards}
       <span class="text-link">VIEW DETAILS &amp; DEMO ↗</span></article><article class="card price-card industry-card" data-go="site-school" role="link" tabindex="0" aria-label="View School & Education website details">
       <div class="industry-thumb thumb-site-school"><span>🎓</span></div>
       <span class="tier">WEBSITE CATEGORY</span><h3>School & Education</h3><p>An education website for classes, admissions, fees, facilities and school information.</p>
-      <div class="price">Custom Quote</div><div class="price-note">Estimated project price</div>
+      <div class="price">Rs 4,000 – 10,000</div><div class="price-note">Estimated project price</div>
+      <span class="text-link">VIEW DETAILS &amp; DEMO ↗</span></article><article class="card price-card industry-card" data-go="site-hospital" role="link" tabindex="0" aria-label="View Hospital website details">
+      <div class="industry-thumb thumb-site-hospital"><span>🏥</span></div>
+      <span class="tier">WEBSITE CATEGORY</span><h3>Hospital</h3><p>A trusted hospital website for departments, doctors, facilities and patient appointment enquiries.</p>
+      <div class="price">Rs 6,000 – 20,000</div><div class="price-note">Estimated project price</div>
       <span class="text-link">VIEW DETAILS &amp; DEMO ↗</span></article></div>
 <article class="card price-card custom-card"><div class="custom-info"><span class="tier">FULLY CUSTOMIZABLE</span>
 <div class="price">Your Idea. Your Website.</div><div class="price-note">We can tailor the website to your business and budget.</div>
 <ul class="feat"><li>Custom pages, sections and content</li><li>Colors, fonts, images and animations</li><li>Menus, products, forms, galleries and more</li><li>Mobile-friendly design and demo preview</li></ul></div>
 <a href="https://wa.me/923097570473?text=Hi%2C%20I%20want%20a%20custom%20website.%20Please%20discuss%20my%20requirements." class="btn" target="_blank" rel="noopener">Discuss Custom Website ↗</a></article>
-<div class="notice"><span class="pill">HOW PRICING WORKS</span><p>Prices are estimated ranges. Final quotes depend on pages, features, content and custom requirements. School website pricing is available on request.</p>
+<div class="notice"><span class="pill">HOW PRICING WORKS</span><p>Prices are estimated ranges. Final quotes depend on pages, features, content and custom requirements.</p>
 <a href="https://wa.me/923097570473" class="btn" target="_blank" rel="noopener">Get a Quote ↗</a></div></div></section><section class="page-view category-detail" id="view-site-fastfood" hidden><div class="container">
       <a class="back" href="#website-pricing" data-go="website-pricing">← Back to Website Categories</a>
       <div class="detail-hero"><div class="detail-copy"><span class="tier">BUSINESS WEBSITE</span>
@@ -612,7 +650,7 @@ header{animation:hdrIn .9s var(--ease) .9s backwards}
       <a class="back" href="#website-pricing" data-go="website-pricing">← Back to Website Categories</a>
       <div class="detail-hero"><div class="detail-copy"><span class="tier">BUSINESS WEBSITE</span>
       <h2>School & Education Website</h2><p>An education website for classes, admissions, fees, facilities and school information. We can tailor the layout, sections and content to your brand and requirements.</p>
-      <div class="detail-price">Custom Quote</div><small>Estimated project price · Final quote depends on requirements</small>
+      <div class="detail-price">Rs 4,000 – 10,000</div><small>Estimated project price · Final quote depends on requirements</small>
       <div class="actions detail-actions"><a class="btn" href="https://tayyab-ajar-official.github.io/school.-demo/" target="_blank" rel="noopener">Open Live Demo ↗</a>
       <a class="btn btn-outline" href="https://wa.me/923097570473?text=Hi%2C%20I%20am%20interested%20in%20a%20School%20%26%20Education%20website.%20Please%20share%20details%20and%20a%20quote." target="_blank" rel="noopener">Get This Website ↗</a></div></div>
       <div class="detail-image" style="background-image:linear-gradient(0deg,#08090d88,#08090d05),url('https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1200&q=85')"><span>🎓</span></div></div>
@@ -622,6 +660,52 @@ header{animation:hdrIn .9s var(--ease) .9s backwards}
       <article class="card"><div class="card-icon">⚙️</div><h3>Fully Customizable</h3><ul class="feat"><li>Your preferred colors, fonts and logo</li><li>Custom pages, sections, images and text</li><li>Animations, effects and interactive elements</li><li>Extra features based on your needs</li></ul></article></div>
       <div class="notice"><span class="pill">SEE IT IN ACTION</span><p>Open the live demo to explore an example of this website category. Your final website can be customized for your own business.</p>
       <a href="https://tayyab-ajar-official.github.io/school.-demo/" class="btn" target="_blank" rel="noopener">View Live Demo ↗</a></div></div></section>
+<section class="page-view category-detail" id="view-game-dbz" hidden><div class="container">
+      <a class="back" href="#games" data-go="">← Back to Home</a>
+      <div class="detail-hero"><div class="detail-copy"><span class="tier">FIRST GAME FROM OUR STUDIO</span>
+      <h2>Warriors of the Dragon Ball</h2>
+      <p>A fast Dragon Ball action fighting game for Android. Pick your fighter, transform, charge your ki and take on Story Mode, PvP, Team Death Match or play with friends over LAN multiplayer. Built in just 19 days by H Creators &amp; Ajar &amp; Tayyab Studio.</p>
+      <div class="detail-price">Version 1.344</div><small>Android APK · about 25 MB · Landscape game</small>
+      <div class="actions detail-actions game-dl"><a class="btn" href="Warriors_Of_the_Dragon_ball_1.apk" download>Download Full APK Game ↓</a></div></div>
+      <div class="game-logo big"><span class="fallback">🐉</span><img src="game-logo.png" alt="Warriors of the Dragon Ball logo" onerror="this.style.display='none'"></div></div>
+
+      <div class="game-stats">
+        <div class="game-stat"><small>Version</small><b>1.344</b></div>
+        <div class="game-stat"><small>Development time</small><b>19 days</b></div>
+        <div class="game-stat"><small>Development period</small><b>26 Nov 2026 – 15 Dec 2026</b></div>
+        <div class="game-stat"><small>Launch date</small><b>15 Dec 2026</b></div>
+        <div class="game-stat"><small>Studio</small><b>H Creators &amp; Ajar &amp; Tayyab Studio</b></div>
+        <div class="game-stat"><small>Platform</small><b>Android (APK)</b></div>
+      </div>
+
+      <div class="section-title detail-section-title"><small>GAME HIGHLIGHTS</small><h2>Power, forms <span class="gold">and teamwork.</span></h2>
+      <p>This is the very first game released by our studio, and it is packed with characters, transformations and game modes.</p></div>
+
+      <div class="grid detail-features">
+        <article class="card"><div class="card-icon">🎮</div><h3>Game Modes</h3><ul class="feat"><li>Story Mode with 60 levels across the Saiyan, Frieza, Android / Cell and Buu sagas, plus Beerus challenges</li><li>PvP battles against other players</li><li>Team Death Match with team A vs team B</li><li>LAN multiplayer: host a lobby and friends join with a code</li><li>Clear levels together with your team and CPU teammates</li></ul></article>
+        <article class="card"><div class="card-icon">🧑‍🎤</div><h3>Characters</h3><p style="margin-bottom:0">Lots of playable characters, each with their own moves and style:</p><div class="chips"><span>Goku</span><span>Vegeta</span><span>Gohan</span><span>Trunks</span><span>Krillin</span><span>Yamcha</span><span>Frieza</span><span>Golden Frieza</span><span>Android 17</span><span>Super 17</span><span>…and more</span></div></article>
+        <article class="card"><div class="card-icon">🔥</div><h3>Forms &amp; Transformations</h3><ul class="feat"><li>Many forms per character, such as Super Saiyan, Kaioken (with or without) and more</li><li>Switch forms in battle for a big power boost</li><li>Power levels are balanced, so the difference between characters stays good and manageable</li></ul></article>
+        <article class="card"><div class="card-icon">⚡</div><h3>Abilities</h3><ul class="feat"><li>Different abilities for every character, like Kamehameha, Final Flash, ki blasts and beam attacks</li><li>Combos, blocking, flying movement and ki charging</li><li>Special mechanics such as Super 17 absorbing energy</li><li>Hit reactions and effects for punches, blasts and beams</li></ul></article>
+        <article class="card"><div class="card-icon">🛠️</div><h3>Extra Features</h3><ul class="feat"><li>Character database with characters, forms and teams</li><li>Map selection and player profile</li><li>Editable on-screen controls and joystick</li><li>Theme song, sound settings and loading screen</li><li>Shop with coupon codes</li></ul></article>
+        <article class="card"><div class="card-icon">🏢</div><h3>About the Studio</h3><ul class="feat"><li>Made by H Creators &amp; Ajar &amp; Tayyab Studio</li><li>This is our studio’s first game</li><li>Version 1.344, launched on 15 December 2026</li><li>Developed in 19 days, from 26 November 2026</li></ul></article>
+      </div>
+
+      <div class="notice"><span class="pill">DOWNLOAD</span><p>Download the full APK and install it on your Android phone. If your phone asks, allow installing apps from this source in your settings.</p>
+      <a href="Warriors_Of_the_Dragon_ball_1.apk" class="btn" download>Download Full APK Game ↓</a></div></div></section>
+<section class="page-view category-detail" id="view-site-hospital" hidden><div class="container">
+      <a class="back" href="#website-pricing" data-go="website-pricing">← Back to Website Categories</a>
+      <div class="detail-hero"><div class="detail-copy"><span class="tier">BUSINESS WEBSITE</span>
+      <h2>Hospital Website</h2><p>A trusted hospital website for departments, doctors, facilities and patient appointment enquiries. We can tailor the layout, sections and content to your brand and requirements.</p>
+      <div class="detail-price">Rs 6,000 – 20,000</div><small>Estimated project price · Final quote depends on requirements</small>
+      <div class="actions detail-actions"><a class="btn" href="https://tayyab-ajar-official.github.io/Elhospital/" target="_blank" rel="noopener">Open Live Demo ↗</a>
+      <a class="btn btn-outline" href="https://wa.me/923097570473?text=Hi%2C%20I%20am%20interested%20in%20a%20Hospital%20website.%20Please%20share%20details%20and%20a%20quote." target="_blank" rel="noopener">Get This Website ↗</a></div></div>
+      <div class="detail-image" style="background-image:linear-gradient(135deg,#0d2a33,#0a1a24 55%,#14323a)"><span>🏥</span></div></div>
+      <div class="section-title detail-section-title"><small>WHAT CAN BE INCLUDED</small><h2>Made for <span class="gold">your business.</span></h2>
+      <p>Every design can be adjusted to match your brand, services and audience.</p></div>
+      <div class="grid detail-features"><article class="card"><div class="card-icon">✦</div><h3>Website Features</h3><ul class="feat"><li>Departments and medical services</li><li>Doctors list and profiles</li><li>Hospital timings, facilities and location</li><li>Appointment enquiry and contact</li></ul></article>
+      <article class="card"><div class="card-icon">⚙️</div><h3>Fully Customizable</h3><ul class="feat"><li>Your preferred colors, fonts and logo</li><li>Custom pages, sections, images and text</li><li>Animations, effects and interactive elements</li><li>Extra features based on your needs</li></ul></article></div>
+      <div class="notice"><span class="pill">SEE IT IN ACTION</span><p>Open the live demo to explore an example of this website category. Your final website can be customized for your own business.</p>
+      <a href="https://tayyab-ajar-official.github.io/Elhospital/" class="btn" target="_blank" rel="noopener">View Live Demo ↗</a></div></div></section>
 <section class="page-view" id="view-animation" hidden>
   <div class="container">
     <a class="back" href="#home" data-go="">← Back to Home</a>
